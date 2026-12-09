@@ -3,158 +3,492 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dr. A. Aditya Prasad | Chemistry & Crystallography</title>
-<meta name="description" content="Dr. A. Aditya Prasad, Associate Professor of Chemistry, CMR Technical Campus, Hyderabad. Crystal engineering, single-crystal XRD, DFT and nonlinear optical materials.">
+<title>Dr. A. Aditya Prasad | Crystal Engineering & Structural Chemistry</title>
+<meta name="description" content="Dr. A. Aditya Prasad, chemist and crystallographer. Crystal engineering, single-crystal X-ray diffraction, Hirshfeld and energy-framework analysis, DFT and nonlinear optical materials. 52 SCI papers, 111 peer reviews.">
+<meta property="og:title" content="Dr. A. Aditya Prasad | Crystal Engineering & Structural Chemistry">
+<meta property="og:image" content="assets/photo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#14213d;--muted:#5b6475;--bg:#fbfaf7;--card:#fff;--accent:#0f766e;--accent2:#c2410c;--line:#e6e2da}
+:root{
+  --bg:#07111f;--bg2:#0c1a2e;--panel:#0f2138;--line:#1d3555;--ink:#e6eef8;--muted:#93a7c1;
+  --cyan:#22d3ee;--teal:#2dd4bf;--amber:#fbbf24;--rose:#fb7185;--violet:#a78bfa;
+  --q1:#2dd4bf;--q2:#38bdf8;--q3:#fbbf24;--q4:#fb7185;
+}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
-a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.2}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-nav{position:sticky;top:0;background:rgba(251,250,247,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
-nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
-nav .brand{font-family:Fraunces,serif;font-weight:700;color:var(--ink)}
-nav ul{display:flex;gap:22px;list-style:none;font-size:.92rem}
-nav ul a{color:var(--muted)}nav ul a:hover{color:var(--accent);text-decoration:none}
-.hero{padding:80px 0 60px;position:relative;overflow:hidden}
-.hero svg.lattice{position:absolute;right:-60px;top:20px;width:460px;opacity:.16}
-.eyebrow{color:var(--accent2);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem}
-.hero h1{font-size:clamp(2.2rem,5vw,3.6rem);margin:12px 0 10px}
-.hero p.role{font-size:1.15rem;color:var(--muted);max-width:640px}
-.hero p.hon{margin-top:10px;font-weight:500}
-.btns{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
-.btn{padding:10px 18px;border-radius:8px;border:1px solid var(--accent);font-weight:500;font-size:.92rem}
-.btn.primary{background:var(--accent);color:#fff}.btn:hover{text-decoration:none;opacity:.88}
-.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin:10px 0 70px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;text-align:center}
-.stat b{display:block;font-family:Fraunces,serif;font-size:2.1rem;color:var(--accent)}
-.stat span{font-size:.82rem;color:var(--muted)}
-section{padding:56px 0;border-top:1px solid var(--line)}
-section h2{font-size:2rem;margin-bottom:24px}
-.grid2{display:grid;grid-template-columns:1.4fr 1fr;gap:40px}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
-.tag{background:#e7f3f1;color:var(--accent);padding:6px 12px;border-radius:999px;font-size:.85rem}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
-.card h3{font-size:1.15rem;margin-bottom:8px}.card p{color:var(--muted);font-size:.93rem}
-.timeline{list-style:none;border-left:2px solid var(--line);padding-left:22px}
-.timeline li{margin-bottom:20px;position:relative}
-.timeline li::before{content:"";position:absolute;left:-29px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
-.timeline .yr{font-size:.82rem;color:var(--accent2);font-weight:600}
-.timeline .t{font-weight:600}.timeline .o{color:var(--muted);font-size:.93rem}
-.pubs{list-style:none;counter-reset:p}
-.pubs li{counter-increment:p;padding:14px 0 14px 44px;border-bottom:1px solid var(--line);position:relative;font-size:.95rem}
-.pubs li::before{content:counter(p);position:absolute;left:0;top:14px;width:30px;height:30px;border-radius:50%;background:#fdeee6;color:var(--accent2);font-weight:600;display:grid;place-items:center;font-size:.85rem}
-.pubs em{color:var(--muted)}
-.links{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.links a{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;color:var(--ink)}
-.links a small{display:block;color:var(--muted)}.links a:hover{border-color:var(--accent);text-decoration:none}
-footer{padding:30px 0;text-align:center;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
-@media(max-width:820px){.stats{grid-template-columns:repeat(2,1fr)}.grid2,.cards,.links{grid-template-columns:1fr}nav ul{display:none}.hero svg.lattice{display:none}}
+body{font-family:"Space Grotesk",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='97' viewBox='0 0 84 97'%3E%3Cpath d='M42 0l42 24.25v48.5L42 97 0 72.75v-48.5z' fill='none' stroke='%2322d3ee' stroke-opacity='.045'/%3E%3C/svg%3E");}
+a{color:var(--cyan);text-decoration:none}a:hover{text-decoration:underline}
+.serif{font-family:"Source Serif 4",Georgia,serif}
+.mono{font-family:"JetBrains Mono",monospace}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(7,17,31,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--ink)}
+.logo svg{width:28px;height:28px}
+nav ul{display:flex;gap:4px;list-style:none}
+nav ul a{color:var(--muted);font-size:.9rem;padding:8px 12px;border-radius:8px}
+nav ul a:hover{color:var(--ink);background:var(--panel);text-decoration:none}
+#menuBtn{display:none;background:none;border:1px solid var(--line);color:var(--ink);padding:6px 10px;border-radius:8px;font:inherit}
+/* hero */
+.hero{position:relative;min-height:88vh;display:flex;align-items:center;overflow:hidden;border-bottom:1px solid var(--line)}
+#mol{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.35fr .9fr;gap:56px;align-items:center;padding-top:40px;padding-bottom:60px}
+.kicker{font-family:"JetBrains Mono",monospace;font-size:.8rem;color:var(--cyan);letter-spacing:.08em}
+.hero h1{font-size:clamp(2.4rem,5.4vw,4.2rem);line-height:1.05;margin:14px 0 18px;font-weight:700;letter-spacing:-.02em}
+.hero h1 span{background:linear-gradient(90deg,var(--cyan),var(--teal) 50%,var(--amber));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-family:"Source Serif 4",serif;font-size:1.2rem;color:#c5d4e8;max-width:620px}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 28px}
+.badge{border:1px solid var(--line);background:rgba(15,33,56,.7);padding:7px 12px;border-radius:999px;font-size:.84rem;color:#cfe0f3}
+.badge b{color:var(--amber);font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:10px;font-weight:600;font-size:.93rem;border:1px solid var(--line);color:var(--ink);background:var(--panel)}
+.btn.primary{background:linear-gradient(135deg,#0891b2,#14b8a6);border-color:transparent;color:#03121f}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.portrait{position:relative;justify-self:center;width:min(360px,80vw);aspect-ratio:1}
+.portrait .hex{position:absolute;inset:0;clip-path:polygon(25% 3%,75% 3%,100% 50%,75% 97%,25% 97%,0 50%);background:linear-gradient(135deg,var(--cyan),var(--teal),var(--amber));padding:4px}
+.portrait .hex>div{width:100%;height:100%;clip-path:inherit;background:url(assets/photo.jpg) center 18%/cover}
+.portrait .orbit{position:absolute;inset:-26px;border:1px dashed rgba(34,211,238,.35);border-radius:50%;animation:spin 40s linear infinite}
+.portrait .orbit::before,.portrait .orbit::after{content:"";position:absolute;width:14px;height:14px;border-radius:50%;background:var(--amber);top:-7px;left:50%;box-shadow:0 0 18px var(--amber)}
+.portrait .orbit::after{background:var(--cyan);top:auto;bottom:-7px;box-shadow:0 0 18px var(--cyan)}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:-46px;position:relative;z-index:2}
+.stat{background:linear-gradient(180deg,var(--panel),var(--bg2));border:1px solid var(--line);border-radius:14px;padding:18px 14px;text-align:center}
+.stat b{display:block;font-size:2.1rem;font-weight:700;color:var(--cyan);line-height:1.1}
+.stat span{font-size:.78rem;color:var(--muted)}
+/* sections */
+section{padding:90px 0}
+.sec-head{margin-bottom:36px}
+.sec-head .kicker{display:block;margin-bottom:8px}
+.sec-head h2{font-size:clamp(1.8rem,3.5vw,2.6rem);letter-spacing:-.01em}
+.sec-head p{color:var(--muted);max-width:720px;margin-top:8px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.card{background:linear-gradient(180deg,rgba(15,33,56,.92),rgba(12,26,46,.92));border:1px solid var(--line);border-radius:16px;padding:26px}
+.card h3{font-size:1.15rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.95rem}
+.about-text p{font-family:"Source Serif 4",serif;font-size:1.08rem;color:#cbd9ea;margin-bottom:14px}
+.vision{border-left:3px solid var(--amber);padding:6px 0 6px 18px;margin-top:18px;font-style:italic;color:#e9dcb8}
+/* research */
+.themes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.theme .ic{width:52px;height:52px;border-radius:12px;display:grid;place-items:center;background:rgba(34,211,238,.1);border:1px solid rgba(34,211,238,.3);margin-bottom:16px}
+.theme .ic svg{width:30px;height:30px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.tool{font-family:"JetBrains Mono",monospace;font-size:.8rem;padding:6px 12px;border-radius:8px;border:1px solid var(--line);color:#bfe9f3;background:rgba(34,211,238,.06)}
+/* analytics */
+.charts{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.chart{padding:24px}
+.chart h3{display:flex;justify-content:space-between;align-items:baseline;font-size:1.05rem;margin-bottom:4px}
+.chart h3 small{font-family:"JetBrains Mono",monospace;font-size:.72rem;color:var(--muted);font-weight:400}
+.chart .note{font-size:.8rem;color:var(--muted);margin-bottom:12px}
+.chart svg{width:100%;height:auto;display:block}
+.legend{display:flex;flex-wrap:wrap;gap:14px;margin-top:10px;font-size:.82rem;color:var(--muted)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:middle}
+.chart.wide{grid-column:1/-1}
+/* publications */
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:22px}
+.filters input{flex:1;min-width:220px;background:var(--panel);border:1px solid var(--line);color:var(--ink);padding:11px 14px;border-radius:10px;font:inherit}
+.chip{background:var(--panel);border:1px solid var(--line);color:var(--muted);padding:8px 14px;border-radius:999px;cursor:pointer;font:inherit;font-size:.85rem}
+.chip.on{color:#03121f;background:var(--cyan);border-color:var(--cyan)}
+.count{font-family:"JetBrains Mono",monospace;font-size:.8rem;color:var(--muted);margin-left:auto}
+.pub{display:grid;grid-template-columns:54px 1fr auto;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);align-items:start}
+.pub .n{font-family:"JetBrains Mono",monospace;color:var(--muted);font-size:.85rem;padding-top:3px}
+.pub .t{font-family:"Source Serif 4",serif;font-size:1.05rem;color:var(--ink);line-height:1.45}
+.pub .a{font-size:.86rem;color:var(--muted);margin-top:4px}
+.pub .a b{color:var(--amber);font-weight:600}
+.pub .j{font-size:.86rem;margin-top:4px;color:#b8cbe2}
+.pub .j em{color:#d7e6f7}
+.pub .tags{display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+.q{font-family:"JetBrains Mono",monospace;font-size:.75rem;font-weight:500;padding:4px 10px;border-radius:6px;color:#03121f}
+.q.Q1{background:var(--q1)}.q.Q2{background:var(--q2)}.q.Q3{background:var(--q3)}.q.Q4{background:var(--q4)}
+.role{font-size:.7rem;padding:3px 8px;border-radius:6px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.yr-h{font-family:"JetBrains Mono",monospace;color:var(--cyan);font-size:.85rem;margin:28px 0 4px;letter-spacing:.1em}
+/* reviews */
+.rev{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:start}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}
+th{font-family:"JetBrains Mono",monospace;font-size:.72rem;color:var(--muted);font-weight:400;letter-spacing:.06em;text-transform:uppercase}
+td.num{font-family:"JetBrains Mono",monospace;color:var(--cyan);text-align:right}
+.big{font-size:4rem;font-weight:700;line-height:1;background:linear-gradient(90deg,var(--cyan),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+/* posts */
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.post{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.post .cover{height:150px;position:relative;display:grid;place-items:center;overflow:hidden}
+.post .cover svg{width:100%;height:100%}
+.post .body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.post .date{font-family:"JetBrains Mono",monospace;font-size:.75rem;color:var(--amber)}
+.post h3{font-size:1.08rem;line-height:1.3}
+.post p{font-size:.9rem;color:var(--muted)}
+.post .cat{align-self:flex-start;font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;color:var(--cyan);border:1px solid rgba(34,211,238,.35);padding:2px 8px;border-radius:6px}
+/* timeline */
+.tl{list-style:none;position:relative;padding-left:26px}
+.tl::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--cyan),var(--teal),transparent)}
+.tl li{position:relative;margin-bottom:22px}
+.tl li::before{content:"";position:absolute;left:-25px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--cyan)}
+.tl .y{font-family:"JetBrains Mono",monospace;font-size:.78rem;color:var(--amber)}
+.tl .h{font-weight:600}
+.tl .o{color:var(--muted);font-size:.9rem}
+/* contact */
+.links{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.links a{display:block;padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--panel);color:var(--ink)}
+.links a small{display:block;font-family:"JetBrains Mono",monospace;font-size:.75rem;color:var(--muted);margin-top:4px;word-break:break-all}
+.links a:hover{border-color:var(--cyan);text-decoration:none}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:.85rem;text-align:center}
+.reveal{opacity:0;transform:translateY(18px);transition:all .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:960px){
+  .hero .wrap,.grid2,.rev{grid-template-columns:1fr}
+  .portrait{order:-1;width:240px}
+  .stats{grid-template-columns:repeat(3,1fr);margin-top:20px}
+  .themes,.posts{grid-template-columns:1fr 1fr}
+  .charts{grid-template-columns:1fr}
+  .links{grid-template-columns:1fr 1fr}
+  nav ul{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg);padding:10px 24px;border-bottom:1px solid var(--line)}
+  nav ul.open{display:flex}
+  #menuBtn{display:block}
+}
+@media(max-width:600px){.themes,.posts,.links{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.pub{grid-template-columns:38px 1fr}.pub .tags{grid-column:2;flex-direction:row;align-items:center}}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><a class="brand" href="#top">A. Aditya Prasad</a>
-<ul><li><a href="#about">About</a></li><li><a href="#research">Research</a></li><li><a href="#experience">Experience</a></li><li><a href="#publications">Publications</a></li><li><a href="#teaching">Teaching</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
 
-<header class="hero" id="top"><div class="wrap">
-<svg class="lattice" viewBox="0 0 200 200" aria-hidden="true"><g stroke="#0f766e" stroke-width="1.5" fill="none"><path d="M40 60 L100 30 L160 60 L160 130 L100 160 L40 130 Z"/><path d="M40 60 L100 90 L160 60 M100 90 L100 160"/><path d="M70 45 L130 75 M70 145 L70 75 L130 45"/></g><g fill="#c2410c"><circle cx="40" cy="60" r="6"/><circle cx="100" cy="30" r="6"/><circle cx="160" cy="60" r="6"/><circle cx="160" cy="130" r="6"/><circle cx="100" cy="160" r="6"/><circle cx="40" cy="130" r="6"/><circle cx="100" cy="90" r="8"/></g></svg>
-<div class="eyebrow">Chemistry · Crystallography · DFT</div>
-<h1>Dr. A. Aditya Prasad</h1>
-<p class="role">Associate Professor of Chemistry, Department of Chemistry, CMR Technical Campus, Hyderabad, India</p>
-<p class="hon">Honorary Professor, Institute of General and Inorganic Chemistry, Academy of Sciences of the Republic of Uzbekistan</p>
-<div class="btns"><a class="btn primary" href="#publications">View publications</a><a class="btn" href="https://scholar.google.com/citations?user=wMnXURYAAAAJ" target="_blank" rel="noopener">Google Scholar</a><a class="btn" href="https://chemistryisworld.blogspot.com/" target="_blank" rel="noopener">Chemistry notes blog</a></div>
-</div></header>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><svg viewBox="0 0 40 40"><polygon points="20,3 35,11.5 35,28.5 20,37 5,28.5 5,11.5" fill="none" stroke="#22d3ee" stroke-width="2.5"/><circle cx="20" cy="20" r="6" fill="none" stroke="#fbbf24" stroke-width="2.5"/></svg>A. Aditya Prasad</a>
+  <button id="menuBtn" aria-label="Menu">Menu</button>
+  <ul id="menu">
+    <li><a href="#about">About</a></li><li><a href="#research">Research</a></li><li><a href="#analytics">Analytics</a></li>
+    <li><a href="#publications">Publications</a></li><li><a href="#reviews">Peer Review</a></li><li><a href="#news">News</a></li>
+    <li><a href="#career">Career</a></li><li><a href="#contact">Contact</a></li>
+  </ul>
+</div></nav>
 
-<div class="wrap"><div class="stats">
-<div class="stat"><b>52</b><span>SCI journal papers</span></div>
-<div class="stat"><b>45</b><span>Q1 + Q2 papers</span></div>
-<div class="stat"><b>391</b><span>Scopus citations</span></div>
-<div class="stat"><b>11</b><span>Scopus h-index</span></div>
-<div class="stat"><b>111</b><span>Peer reviews, 19 journals</span></div>
-</div></div>
+<header class="hero" id="top">
+  <canvas id="mol" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <div class="kicker">// CRYSTAL ENGINEERING · SC-XRD · DFT · NLO MATERIALS</div>
+      <h1>Dr. A. Aditya Prasad<br><span>Structural Chemist</span></h1>
+      <p class="lead">I study how molecules arrange themselves in crystals, and how that arrangement controls the optical, electronic and biological behaviour of materials.</p>
+      <div class="badges">
+        <span class="badge"><b>Associate Professor</b> · CMR Technical Campus, Hyderabad</span>
+        <span class="badge"><b>Honorary Professor</b> · IGIC, Academy of Sciences of Uzbekistan</span>
+      </div>
+      <div class="btns">
+        <a class="btn primary" href="#publications">Explore 52 publications →</a>
+        <a class="btn" href="https://scholar.google.com/citations?user=wMnXURYAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+        <a class="btn" href="https://orcid.org/0000-0002-0328-7217" target="_blank" rel="noopener">ORCID</a>
+      </div>
+    </div>
+    <div class="portrait"><div class="orbit"></div><div class="hex"><div role="img" aria-label="Photo of Dr. A. Aditya Prasad"></div></div></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><b data-to="52">0</b><span>SCI journal papers</span></div>
+    <div class="stat"><b data-to="45">0</b><span>Q1 + Q2 papers</span></div>
+    <div class="stat"><b data-to="391">0</b><span>Scopus citations</span></div>
+    <div class="stat"><b data-to="11">0</b><span>Scopus h-index</span></div>
+    <div class="stat"><b data-to="111">0</b><span>Peer reviews</span></div>
+    <div class="stat"><b data-to="19">0</b><span>Journals reviewed for</span></div>
+  </div>
+</div>
 
 <section id="about"><div class="wrap grid2">
-<div><h2>About</h2>
-<p>I am a chemist and crystallographer with more than 10 years of teaching and research experience. My research connects crystal growth, single-crystal X-ray diffraction and density functional theory to explain structure–property relationships in organic, inorganic and coordination compounds, including nonlinear optical materials.</p>
-<p style="margin-top:12px">I have published 52 SCI-indexed papers and two books, and have completed 111 peer reviews for 19 journals, including 84 for the <em>Journal of Molecular Structure</em> (Elsevier).</p></div>
-<div><h3 style="margin-bottom:8px">Honours</h3>
-<ul class="timeline">
-<li><div class="yr">2026</div><div class="t">Honorary Professor</div><div class="o">IGIC, Academy of Sciences of Uzbekistan</div></li>
-<li><div class="yr">2014</div><div class="t">First Prize, Best Paper</div><div class="o">UGC National Seminar on X-ray Crystallography</div></li>
-<li><div class="yr">Elsevier</div><div class="t">Reviewer Recognition</div><div class="o">84 reviews, J. Mol. Struct.</div></li>
-<li><div class="yr">Member</div><div class="t">Life Member, IAENG</div><div class="o">No. 555003</div></li>
-</ul></div>
+  <div class="about-text reveal">
+    <div class="sec-head"><span class="kicker">01 / ABOUT</span><h2>Chemist and crystallographer</h2></div>
+    <p>I have more than ten years of teaching and research experience in chemistry. My work joins crystal growth, single-crystal X-ray diffraction and density functional theory to explain structure–property relationships in organic, inorganic and coordination compounds, including nonlinear optical materials.</p>
+    <p>I trained under Dr. SP. Meenakshisundaram at Annamalai University as a UGC Major Research Project Fellow, and worked at the School of Chemistry, University of Hyderabad, with Prof. T. P. Radhakrishnan. Today I collaborate with groups in India and Uzbekistan on new coordination compounds and functional organic crystals.</p>
+    <div class="vision">My aim is to build an independent research programme in crystal engineering, designing molecular crystals with predictable structures and useful optical and electronic properties.</div>
+  </div>
+  <div class="reveal">
+    <div class="card">
+      <h3 style="margin-bottom:16px">Honours &amp; distinctions</h3>
+      <ul class="tl">
+        <li><div class="y">SEP 2026</div><div class="h">Honorary Professor</div><div class="o">Institute of General and Inorganic Chemistry, Academy of Sciences of the Republic of Uzbekistan</div></li>
+        <li><div class="y">ELSEVIER</div><div class="h">Reviewer Recognition, 84 reviews</div><div class="o">Journal of Molecular Structure</div></li>
+        <li><div class="y">MAR 2026</div><div class="h">Life Member, IAENG</div><div class="o">International Association of Engineers, No. 555003</div></li>
+        <li><div class="y">DEC 2015</div><div class="h">Third Prize, Oral Paper</div><div class="o">14th Prof. K. V. Thomas Endowment National Seminar, Sacred Heart College, Thevara</div></li>
+        <li><div class="y">OCT 2014</div><div class="h">First Prize, Best Paper</div><div class="o">UGC National Seminar on Recent Trends in X-ray Crystallography</div></li>
+      </ul>
+    </div>
+  </div>
 </div></section>
 
-<section id="research"><div class="wrap">
-<h2>Research</h2>
-<div class="cards">
-<div class="card"><h3>Crystal engineering</h3><p>Design and growth of organic, inorganic and metal–organic single crystals; polymorphism and supramolecular assembly.</p></div>
-<div class="card"><h3>Structure analysis</h3><p>Single-crystal XRD, Hirshfeld surfaces and interaction-energy frameworks to map how molecules pack.</p></div>
-<div class="card"><h3>DFT &amp; NLO materials</h3><p>Electronic structure, FMO/MEP and QTAIM studies linked to optical and nonlinear optical properties.</p></div>
-</div>
-<h3 style="margin:30px 0 6px">Tools</h3>
-<div class="tags"><span class="tag">Olex2</span><span class="tag">SHELX / ShelXle</span><span class="tag">WinGX</span><span class="tag">PLATON</span><span class="tag">Mercury (CCDC)</span><span class="tag">CrystalExplorer</span><span class="tag">AIMAll</span><span class="tag">Gaussian / GaussView</span><span class="tag">AutoDock</span></div>
+<section id="research" style="background:linear-gradient(180deg,transparent,rgba(12,26,46,.6),transparent)"><div class="wrap">
+  <div class="sec-head reveal"><span class="kicker">02 / RESEARCH</span><h2>From molecules to functional crystals</h2><p>Three connected lines of work: growing the crystal, solving and reading its structure, and computing why it behaves as it does.</p></div>
+  <div class="themes">
+    <div class="card theme reveal"><div class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="#22d3ee" stroke-width="1.8"><path d="M16 3l11 6.5v13L16 29 5 22.5v-13z"/><path d="M16 3v26M5 9.5l22 13M27 9.5l-22 13"/></svg></div><h3>Crystal engineering</h3><p>Design and growth of organic salts, metal complexes and coordination polymers; polymorphism, proton transfer and hydrogen-bonded supramolecular assembly.</p></div>
+    <div class="card theme reveal"><div class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="#2dd4bf" stroke-width="1.8"><circle cx="16" cy="16" r="12"/><circle cx="16" cy="16" r="6"/><circle cx="16" cy="16" r="1.5" fill="#2dd4bf"/><path d="M16 2v4M16 26v4M2 16h4M26 16h4"/></svg></div><h3>Structure &amp; interactions</h3><p>Single-crystal XRD, Hirshfeld surfaces, fingerprint plots and interaction-energy frameworks that show how molecules pack and which contacts hold the lattice together.</p></div>
+    <div class="card theme reveal"><div class="ic"><svg viewBox="0 0 32 32" fill="none" stroke="#fbbf24" stroke-width="1.8"><path d="M4 24c4-14 8-14 12 0s8 14 12 0"/><path d="M4 8h24" stroke-dasharray="2 3"/></svg></div><h3>DFT &amp; NLO materials</h3><p>Frontier orbitals, MEP, NBO, QTAIM and hyperpolarizability calculations linked to measured optical, nonlinear optical and dielectric properties.</p></div>
+  </div>
+  <div class="tools reveal">
+    <span class="tool">Olex2</span><span class="tool">SHELX / ShelXle</span><span class="tool">WinGX</span><span class="tool">PLATON</span><span class="tool">Mercury (CCDC)</span><span class="tool">CrystalExplorer</span><span class="tool">AIMAll</span><span class="tool">Gaussian / GaussView</span><span class="tool">AutoDock</span>
+  </div>
 </div></section>
 
-<section id="experience"><div class="wrap grid2">
-<div><h2>Experience</h2>
-<ul class="timeline">
-<li><div class="yr">2017 – present</div><div class="t">Associate Professor (from Feb 2026)</div><div class="o">CMR Technical Campus, Hyderabad</div></li>
-<li><div class="yr">2015 – 2017</div><div class="t">Assistant Professor (Senior Grade)</div><div class="o">Malla Reddy College of Engineering &amp; Technology, Hyderabad</div></li>
-<li><div class="yr">2012 – 2015</div><div class="t">Assistant Professor (Grade-II), NAAC Coordinator</div><div class="o">St. Martin's Engineering College, Hyderabad</div></li>
-<li><div class="yr">2011 – 2012</div><div class="t">Assistant Professor (Grade-I)</div><div class="o">Kalasalingam Academy of Research and Education</div></li>
-</ul></div>
-<div><h2>Education</h2>
-<ul class="timeline">
-<li><div class="yr">2016</div><div class="t">Ph.D. in Chemistry</div><div class="o">Annamalai University</div></li>
-<li><div class="yr">2009</div><div class="t">M.Sc. in Chemistry</div><div class="o">Karunya University</div></li>
-<li><div class="yr">2006</div><div class="t">B.Sc.</div><div class="o">Andhra Loyola College</div></li>
-</ul></div>
+<section id="analytics"><div class="wrap">
+  <div class="sec-head reveal"><span class="kicker">03 / ANALYTICS</span><h2>Research output at a glance</h2><p>Journal quartiles from Scimago (SJR 2025, best category). Citation figures from Scopus.</p></div>
+  <div class="charts">
+    <div class="card chart reveal"><h3>Journal quartile profile <small>52 papers</small></h3><div class="note">86.5% of papers in Q1 or Q2 journals</div><svg id="cQuart" viewBox="0 0 400 260"></svg><div class="legend" id="lQuart"></div></div>
+    <div class="card chart reveal"><h3>Publications by year <small>2014–2026</small></h3><div class="note">33 papers published in 2026</div><svg id="cYear" viewBox="0 0 400 260"></svg></div>
+    <div class="card chart wide reveal"><h3>Where the work is published <small>20 journals</small></h3><div class="note">Bar colour shows the journal's quartile</div><svg id="cJour" viewBox="0 0 820 520"></svg><div class="legend"><span><i style="background:var(--q1)"></i>Q1</span><span><i style="background:var(--q2)"></i>Q2</span><span><i style="background:var(--q3)"></i>Q3</span><span><i style="background:var(--q4)"></i>Q4</span></div></div>
+    <div class="card chart reveal"><h3>Authorship roles <small>of 52 papers</small></h3><div class="note">Roles overlap: 4 first-author papers are also corresponding</div><svg id="cAuth" viewBox="0 0 400 230"></svg></div>
+    <div class="card chart reveal"><h3>Peer review by publisher <small>111 reviews</small></h3><div class="note">From publisher reviewer-recognition certificates</div><svg id="cRevPub" viewBox="0 0 400 230"></svg><div class="legend" id="lRev"></div></div>
+  </div>
 </div></section>
 
-<section id="publications"><div class="wrap">
-<h2>Selected publications (2026)</h2>
-<ol class="pubs">
-<li><b>A. Aditya Prasad*</b>, A distinct polymorphic form of 2-amino-5-nitrobenzophenone: crystal structure, Hirshfeld surface analysis and structure-based DFT study, <em>J. Mol. Struct.</em> 1361 (2026) 145658. <a href="https://doi.org/10.1016/j.molstruc.2026.145658" target="_blank" rel="noopener">DOI</a></li>
-<li><b>A. Aditya Prasad*</b> et al., Crystal growth, structural characterization and optoelectronic properties of 2-aminobenzylaminium picrate organic single crystal, <em>J. Mater. Sci.: Mater. Electron.</em> 37 (2026) 1007. <a href="https://doi.org/10.1007/s10854-026-17448-w" target="_blank" rel="noopener">DOI</a></li>
-<li><b>A. Aditya Prasad*</b>, M. Rajasekar, S. P. Meenakshisundaram, Structural, supramolecular and electronic features of a tetrahedral copper(II)–thiourea coordination complex containing picrate counterions, <em>Polyhedron</em> 290 (2026) 118046. <a href="https://doi.org/10.1016/j.poly.2026.118046" target="_blank" rel="noopener">DOI</a></li>
-<li>G. Mahmoudi, <b>A. Aditya Prasad*</b> et al., Supramolecular organization and electronic structure correlation in a new π-conjugated organic crystal, <em>J. Solid State Chem.</em> 362 (2026) 126204. <a href="https://doi.org/10.1016/j.jssc.2026.126204" target="_blank" rel="noopener">DOI</a></li>
-<li>J. Barasarathi, S. Shanmugam, <b>A. Aditya Prasad</b> et al., Growth, crystal structure, optical limiting and third-order nonlinear optical properties of bis(thiourea) lead dinitrate, <em>Molecules</em> 31 (2026) 3865. <a href="https://doi.org/10.3390/molecules31213865" target="_blank" rel="noopener">DOI</a></li>
-<li>G. B. Sadullaeva, M. R. Ibragimova, <b>A. Aditya Prasad*</b> et al., A paddle-wheel dinuclear cobalt(II) isonicotinamide complex, <em>Inorg. Chem. Commun.</em> 194 (2026) 117529. <a href="https://doi.org/10.1016/j.inoche.2026.117529" target="_blank" rel="noopener">DOI</a></li>
-</ol>
-<p style="margin-top:18px">Full list on <a href="https://scholar.google.com/citations?user=wMnXURYAAAAJ" target="_blank" rel="noopener">Google Scholar</a> and <a href="https://orcid.org/0000-0002-0328-7217" target="_blank" rel="noopener">ORCID</a>.</p>
-<h3 style="margin:30px 0 10px">Books</h3>
-<p><em>Engineering Chemistry</em>, Spectrum Medico Plus Pharma (ISBN 978-93-88096-39-3)<br><em>Environmental Science</em>, Spectrum Medico Plus (ISBN 978-81-945268-3-4)</p>
+<section id="publications" style="background:linear-gradient(180deg,transparent,rgba(12,26,46,.6),transparent)"><div class="wrap">
+  <div class="sec-head reveal"><span class="kicker">04 / PUBLICATIONS</span><h2>All 52 SCI journal papers</h2><p>* corresponding author. Quartile badges follow Scimago SJR 2025. Search by compound, metal, method or journal.</p></div>
+  <div class="filters">
+    <input id="q" type="search" placeholder="Search titles, journals, authors… (e.g. copper, Hirshfeld, picrate)">
+    <button class="chip on" data-f="all">All</button><button class="chip" data-f="Q1">Q1</button><button class="chip" data-f="Q2">Q2</button><button class="chip" data-f="corr">Corresponding</button><button class="chip" data-f="first">First author</button>
+    <span class="count" id="cnt"></span>
+  </div>
+  <div id="pubList"></div>
+  <div class="card" style="margin-top:34px"><h3>Books</h3><p><em>Engineering Chemistry</em>, Spectrum Medico Plus Pharma, ISBN 978-93-88096-39-3<br><em>Environmental Science</em>, Spectrum Medico Plus, ISBN 978-81-945268-3-4</p></div>
 </div></section>
 
-<section id="teaching"><div class="wrap">
-<h2>Teaching &amp; outreach</h2>
-<div class="cards">
-<div class="card"><h3>Chemical World blog</h3><p>Free B.Sc. general chemistry notes: organic, inorganic, physical and analytical.</p><p style="margin-top:10px"><a href="https://chemistryisworld.blogspot.com/" target="_blank" rel="noopener">Visit blog →</a></p></div>
-<div class="card"><h3>YouTube</h3><p>Chemistry lectures on the Live To Learn To Live channel.</p><p style="margin-top:10px"><a href="https://www.youtube.com/@LiveToLearnToLive" target="_blank" rel="noopener">Watch →</a></p></div>
-<div class="card"><h3>Courses</h3><p>Engineering chemistry and environmental science for undergraduate engineering students.</p></div>
-</div>
+<section id="reviews"><div class="wrap">
+  <div class="sec-head reveal"><span class="kicker">05 / PEER REVIEW</span><h2>Reviewer for 19 international journals</h2><p>Counts come from publisher reviewer-recognition certificates (Elsevier, Springer Nature, Bentham Science); 86 of these reviews are also verified on ORCID.</p></div>
+  <div class="rev">
+    <div class="card reveal"><table><thead><tr><th>#</th><th>Journal</th><th>Publisher</th><th>Q</th><th style="text-align:right">Reviews</th></tr></thead><tbody id="revBody"></tbody></table></div>
+    <div class="reveal">
+      <div class="card" style="text-align:center;margin-bottom:22px"><div class="big">111</div><p style="margin-top:8px">manuscripts reviewed, including 84 for the <em>Journal of Molecular Structure</em></p></div>
+      <div class="card chart"><h3>Reviews per journal <small>log scale</small></h3><svg id="cRev" viewBox="0 0 400 420"></svg></div>
+    </div>
+  </div>
 </div></section>
 
-<section id="contact"><div class="wrap">
-<h2>Contact &amp; profiles</h2>
-<div class="links">
-<a href="mailto:adityaaraveti@gmail.com">Email<small>adityaaraveti@gmail.com</small></a>
-<a href="https://scholar.google.com/citations?user=wMnXURYAAAAJ" target="_blank" rel="noopener">Google Scholar<small>wMnXURYAAAAJ</small></a>
-<a href="https://orcid.org/0000-0002-0328-7217" target="_blank" rel="noopener">ORCID<small>0000-0002-0328-7217</small></a>
-<a href="https://www.scopus.com/authid/detail.uri?authorId=56048237500" target="_blank" rel="noopener">Scopus<small>56048237500</small></a>
-<a href="https://www.webofscience.com/wos/author/record/F-7122-2015" target="_blank" rel="noopener">ResearcherID<small>F-7122-2015</small></a>
-<a href="https://vidwan.inflibnet.ac.in/profile/168693" target="_blank" rel="noopener">Vidwan<small>168693</small></a>
-</div>
-<p style="margin-top:18px;color:var(--muted)">Department of Chemistry, CMR Technical Campus, Hyderabad, Telangana, India</p>
+<section id="news" style="background:linear-gradient(180deg,transparent,rgba(12,26,46,.6),transparent)"><div class="wrap">
+  <div class="sec-head reveal"><span class="kicker">06 / NEWS &amp; ACHIEVEMENTS</span><h2>Milestones</h2></div>
+  <div class="posts" id="posts"></div>
 </div></section>
 
-<footer>© 2026 Dr. A. Aditya Prasad</footer>
+<section id="career"><div class="wrap grid2">
+  <div class="reveal"><div class="sec-head"><span class="kicker">07 / CAREER</span><h2>Experience</h2></div>
+    <ul class="tl">
+      <li><div class="y">FEB 2026 – PRESENT</div><div class="h">Associate Professor of Chemistry</div><div class="o">CMR Technical Campus, Hyderabad</div></li>
+      <li><div class="y">DEC 2022 – JAN 2026</div><div class="h">Assistant Professor (Senior Grade)</div><div class="o">Malla Reddy College of Engineering &amp; Technology, Hyderabad</div></li>
+      <li><div class="y">JUN 2017 – DEC 2022</div><div class="h">Assistant Professor (Grade-II), NAAC Coordinator</div><div class="o">St. Martin's Engineering College, Hyderabad</div></li>
+      <li><div class="y">DEC 2015 – JUN 2017</div><div class="h">Assistant Professor (Grade-I)</div><div class="o">Kalasalingam Academy of Research and Education, Madurai</div></li>
+      <li><div class="y">JUL 2012 – DEC 2015</div><div class="h">Research Scholar &amp; UGC Project Fellow</div><div class="o">Department of Chemistry, Annamalai University</div></li>
+      <li><div class="y">JUL 2011 – JUL 2012</div><div class="h">Process Associate</div><div class="o">Sterlite Technologies Limited, Dadra &amp; Nagar Haveli</div></li>
+    </ul>
+  </div>
+  <div class="reveal"><div class="sec-head"><span class="kicker">&nbsp;</span><h2>Education &amp; training</h2></div>
+    <ul class="tl">
+      <li><div class="y">2016</div><div class="h">Ph.D. in Chemistry</div><div class="o">Annamalai University</div></li>
+      <li><div class="y">2014</div><div class="h">DST-SERB School, Density Functional Theory and Beyond</div><div class="o">M. S. University of Baroda, Vadodara</div></li>
+      <li><div class="y">2014 – 2015</div><div class="h">Research project, UGC Networking Resource Centre</div><div class="o">School of Chemistry, University of Hyderabad</div></li>
+      <li><div class="y">2011</div><div class="h">M.Sc. in Chemistry</div><div class="o">Karunya University</div></li>
+      <li><div class="y">2009</div><div class="h">B.Sc.</div><div class="o">Andhra Loyola College, Vijayawada</div></li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="contact" style="padding-bottom:70px"><div class="wrap">
+  <div class="sec-head reveal"><span class="kicker">08 / CONTACT</span><h2>Collaborate</h2><p>I welcome collaborations in crystal structure analysis, DFT studies of new materials, and joint research projects.</p></div>
+  <div class="links reveal">
+    <a href="mailto:adityaaraveti@gmail.com">Email<small>adityaaraveti@gmail.com</small></a>
+    <a href="https://scholar.google.com/citations?user=wMnXURYAAAAJ" target="_blank" rel="noopener">Google Scholar<small>wMnXURYAAAAJ</small></a>
+    <a href="https://orcid.org/0000-0002-0328-7217" target="_blank" rel="noopener">ORCID<small>0000-0002-0328-7217</small></a>
+    <a href="https://www.scopus.com/authid/detail.uri?authorId=56048237500" target="_blank" rel="noopener">Scopus<small>56048237500</small></a>
+    <a href="https://www.webofscience.com/wos/author/record/F-7122-2015" target="_blank" rel="noopener">Web of Science<small>F-7122-2015</small></a>
+    <a href="https://vidwan.inflibnet.ac.in/profile/168693" target="_blank" rel="noopener">Vidwan<small>168693</small></a>
+    <a href="https://www.youtube.com/@LiveToLearnToLive" target="_blank" rel="noopener">YouTube<small>@LiveToLearnToLive</small></a>
+    <a href="https://chemistryisworld.blogspot.com/" target="_blank" rel="noopener">Chemistry notes blog<small>chemistryisworld.blogspot.com</small></a>
+  </div>
+  <p style="margin-top:22px;color:var(--muted)">Department of Chemistry, CMR Technical Campus, Kandlakoya, Hyderabad, Telangana, India</p>
+</div></section>
+
+<footer>© 2026 Dr. A. Aditya Prasad · Metrics as of December 2026</footer>
+
+<script>
+/* ---------- data ---------- */
+const JQ={"J. Mol. Struct.":"Q2","Spectrochim. Acta A":"Q1","Z. Kristallogr. Cryst. Mater.":"Q2","J. Mater. Sci.: Mater. Electron.":"Q2","Acta Crystallogr. B":"Q2","J. Solid State Chem.":"Q2","Polyhedron":"Q3","Chem. Pap.":"Q2","Mol. Cryst. Liq. Cryst.":"Q4","Optik":"Q2","Inorg. Chem. Commun.":"Q1","J. Therm. Anal. Calorim.":"Q2","RSC Adv.":"Q1","J. Appl. Crystallogr.":"Q1","Molecules":"Q1","J. Indian Chem. Soc.":"Q2","Cryst. Res. Technol.":"Q2","Inorg. Nano-Met. Chem.":"Q3","Struct. Chem.":"Q3","J. Coord. Chem.":"Q3"};
+// [no, year, authors (ME = Prasad), title, journal, details, doi, corresponding, first]
+const P=[
+[1,2026,"ME*","A distinct polymorphic form of 2-amino-5-nitrobenzophenone: crystal structure, Hirshfeld surface analysis and structure-based DFT study","J. Mol. Struct.","1361 (2026) 145658","10.1016/j.molstruc.2026.145658",1,1],
+[2,2026,"ME*, K. Koteswara Rao, R. Rajesh, C. Balakrishnan, S. Ganti","Crystal growth, structural characterization and optoelectronic properties of 2-aminobenzylaminium picrate organic single crystal","J. Mater. Sci.: Mater. Electron.","37 (2026) 1007","10.1007/s10854-026-17448-w",1,1],
+[3,2026,"ME*, S. P. Meenakshisundaram","Structural and supramolecular features of (diaminomethylidene)sulfonium picrate: insights from crystallography and interaction energy analysis","J. Mol. Struct.","1364 (2026) 145844","10.1016/j.molstruc.2026.145844",1,1],
+[4,2026,"ME*, M. Rajasekar, S. P. Meenakshisundaram","Structural, supramolecular and electronic features of a tetrahedral copper(II)–thiourea coordination complex containing picrate counterions","Polyhedron","290 (2026) 118046","10.1016/j.poly.2026.118046",1,1],
+[5,2026,"G. Mahmoudi, ME*, A. Atahan et al.","Crystal structure, Hirshfeld surface and interaction energy analysis, and quantum chemical investigation of a heteroaryl-phenyl chalcone derivative","J. Mol. Struct.","1367 (2026) 146131","10.1016/j.molstruc.2026.146131",1,0],
+[6,2026,"G. Mahmoudi, ME* et al.","Crystal structure, Hirshfeld surface analysis, interaction energy framework and electronic structure investigation of a quinoline-substituted indanone chalcone derivative","J. Mol. Struct.","1375 (2026) 146863","10.1016/j.molstruc.2026.146863",1,0],
+[7,2026,"G. Mahmoudi, ME* et al.","Supramolecular organization and electronic structure correlation in a new π-conjugated organic crystal: insights from Hirshfeld surface, energy framework and DFT analysis","J. Solid State Chem.","362 (2026) 126204","10.1016/j.jssc.2026.126204",1,0],
+[8,2026,"S. Shanmugam, ME, P. Suppuraj et al.","Experimental and theoretical investigation of Cs-substituted ammonium dihydrogen phosphate single crystal: structure–property correlations for nonlinear optoelectronic applications","J. Mater. Sci.: Mater. Electron.","(2026)","",0,0],
+[9,2026,"J. Barasarathi, S. Shanmugam, ME et al.","Growth, crystal structure, optical limiting and third-order nonlinear optical properties of bis(thiourea) lead dinitrate","Molecules","31 (2026) 3865","10.3390/molecules31213865",0,0],
+[10,2026,"B. C. U. Tursunov, Y. Y. Yakubov, K. K. Turaev, ME et al.","Crystal structure, supramolecular assembly, and dielectric properties of a one-dimensional cadmium(II) coordination polymer based on 2,5-dibromobenzene-1,4-dicarboxylate","J. Mater. Sci.: Mater. Electron.","37 (2026) 2310","10.1007/s10854-026-18718-3",0,0],
+[11,2026,"N. Suresh Babu, ME, D. Rajaraman et al.","Electronic structure, crystal packing, intermolecular interactions, and dielectric properties of a brominated organic crystal: an integrated DFT and topological analysis","J. Mater. Sci.: Mater. Electron.","37 (2026) 2531","10.1007/s10854-026-18946-7",0,0],
+[12,2026,"P. Amesh, K. Siddi Vighnai, ME* et al.","A dinuclear Zn(II) complex with mixed terephthalate and triazolyl-pyridyl ligands: synthesis, crystal structure, and electronic properties","J. Mol. Struct.","1381 (2026) 147537","10.1016/j.molstruc.2026.147537",1,0],
+[13,2026,"S. N. Kamolov, B. T. Ibragimov, ME* et al.","Supramolecular organization, interaction-energy framework analysis and electronic structure correlation in aqua-bis(5-methyl-1,3-thiazole-2-carboxylato-κN,O)copper(II)","J. Mol. Struct.","1374 (2026) 146798","10.1016/j.molstruc.2026.146798",1,0],
+[14,2026,"A. S. Juraev, R. A. Khamidjanovich, ME* et al.","Synthesis, crystal structure, supramolecular architecture and electronic structure analysis of a new iron(III)–EDTA complex salt","J. Mol. Struct.","1368 (2026) 146273","10.1016/j.molstruc.2026.146273",1,0],
+[15,2026,"S. N. Kamolov, B. T. Ibragimov, ME* et al.","Energy-framework analysis and electronic structure correlation in trans-diaquabis(5-methylthiazole-2-carboxylato-N,O)nickel(II)","J. Mol. Struct.","1372 (2026) 146591","10.1016/j.molstruc.2026.146591",1,0],
+[16,2026,"A. B. U. Mambetov, A. B. Ibragimov, B. M. Ibadullaev, ME* et al.","Structure–property relationships in a cobalt(II) sulfonamide complex: crystallographic, Hirshfeld surface, spectroscopic, docking and antibacterial investigations","J. Coord. Chem.","(2026)","10.1080/00958972.2026.2742429",1,0],
+[17,2026,"S. N. Kamolov, A. B. Ibragimov, ME* et al.","Elucidating supramolecular architecture and electronic properties of a Ni(II) N,O-donor complex via XRD, Hirshfeld surface, energy framework, and DFT studies","J. Mol. Struct.","1381 (2026) 147680","10.1016/j.molstruc.2026.147680",1,0],
+[18,2026,"G. S. Ruziboyeva, K. K. Turaev, A. B. Ibragimov, ME* et al.","Crystal structure and hydrogen-bonded supramolecular architecture of a mixed-ligand Zn(II) thiadiazole complex supported by Hirshfeld surface and energy framework analysis","J. Solid State Chem.","(2026) 126132","10.1016/j.jssc.2026.126132",1,0],
+[19,2026,"G. K. K. Toirova, K. K. Turaev, A. B. Ibragimov, ME* et al.","Polymorphic packing hierarchy in dichlorido-bis(1,10-phenanthroline)manganese(II): interplay of π–π stacking and C–H···Cl interactions and consequences for lattice stabilization and crystal morphology","J. Indian Chem. Soc.","103 (2026) 102783","10.1016/j.jics.2026.102783",1,0],
+[20,2026,"G. K. K. Toirova, K. K. Turaev, K. B. Karimova, ME* et al.","Structural insights, Hirshfeld surface analysis and antimicrobial activity of a supramolecular bis(1,10-phenanthroline)cobalt(II) complex containing sulfate and sulfanilate species","J. Mol. Struct.","1374 (2026) 146809","10.1016/j.molstruc.2026.146809",1,0],
+[21,2026,"A. B. U. Mambetov, A. B. Ibragimov, B. M. Ibadullaev, ME* et al.","Structural organization and electronic properties of a hydrogen-bond-linked Ni(II) sulfonamide: crystallographic, Hirshfeld surface and DFT investigation","Struct. Chem.","(2026)","10.1007/s11224-026-02829-y",1,0],
+[22,2026,"P. Gangadhar, M. Praveen, K. Narendra, P. Amesh, ME*","Synthesis, crystal structure, and supramolecular architecture of a novel tetrahedral triazole ligand: SC-XRD, Hirshfeld, and DFT insights","J. Mol. Struct.","1358 (2026) 145243","10.1016/j.molstruc.2026.145243",1,0],
+[23,2026,"G. B. Sadullaeva, M. R. Ibragimova, ME* et al.","Hydrogen-bond-directed supramolecular assembly and interaction energy framework in a new dicopper(II) acetate–pyridine-4-carboxamide paddlewheel complex","Z. Kristallogr. Cryst. Mater.","(2026)","10.1515/zkri-2026-0022",1,0],
+[24,2026,"G. K. Toirova, K. K. Turaev, ME* et al.","Proton-transfer-driven crystal engineering of 1,10-phenanthrolinium sulfanilate monohydrate: supramolecular interactions, electronic structure and antibacterial activity","J. Mol. Struct.","1377 (2026) 147114","10.1016/j.molstruc.2026.147114",1,0],
+[25,2026,"A. S. Normamatov, S. N. Kamolov, B. T. Ibragimov, ME* et al.","Crystal structure, supramolecular organization, experimental–DFT investigation and germination-promoting activity of 2-hydroxyethanaminium 2-hydroxy-5-nitrobenzoate","J. Mol. Struct.","1377 (2026) 147148","10.1016/j.molstruc.2026.147148",1,0],
+[26,2026,"A. Chinthamreddy*, K. Geetha, S. Manabolu, ME","Influence of auxiliary N-donor ligands on the structure and properties of Zn(II) and Mn(II) benzene-1,4-dicarboxylate metal–organic frameworks","J. Mol. Struct.","(2026) 147237","10.1016/j.molstruc.2026.147237",0,0],
+[27,2026,"P. Amesh, B. Chandramohan Reddy, P. Gangadhar, ME* et al.","Hydrothermal synthesis, crystal structure and supramolecular assembly of a novel Cu(II)–Li(I) coordination polymer generated via in situ formation of 4,4′-thiobis(pyridine-2,6-dicarboxylate)","Polyhedron","299 (2026) 118351","10.1016/j.poly.2026.118351",1,0],
+[28,2026,"G. B. Sadullaeva, M. R. Ibragimova, ME* et al.","A paddle-wheel dinuclear cobalt(II) isonicotinamide complex: crystal structure, supramolecular assembly, electronic structure and antimicrobial activity","Inorg. Chem. Commun.","194 (2026) 117529","10.1016/j.inoche.2026.117529",1,0],
+[29,2026,"A. S. Juraev, A. K. Ruzmetov, ME* et al.","Crystal structure and interaction energy framework analysis of a bioactive Mo(VI) coordination compound","Chem. Pap.","(2026)","10.1007/s11696-026-05540-8",1,0],
+[30,2026,"O. A. Kamlov, A. B. Ibragimov, ME* et al.","Structure, supramolecular organization, and functional properties of a dinuclear manganese(II) coordination material constructed from pyridine-2,5-dicarboxylate and 2,2′-bipyridine ligands","J. Mol. Struct.","1381 (2026) 147782","10.1016/j.molstruc.2026.147782",1,0],
+[31,2026,"S. N. Kamolov, B. T. Ibragimov, L. Bozorov, ME* et al.","Structure–property relationships in bis(2-amino-5-methyl-1,3-thiazol-3-ium) fumarate: crystal chemistry, supramolecular assembly and electronic structure","Z. Kristallogr. Cryst. Mater.","(2026)","10.1515/zkri-2026-0034",1,0],
+[32,2026,"A. K. Ruzmetov, B. T. Ibragimov, L. Bozorov, ME* et al.","Crystal structure and supramolecular interactions in a mixed-ligand zinc(II) salicylate–neocuproine complex","Z. Kristallogr. Cryst. Mater.","(2026)","10.1515/zkri-2026-0049",1,0],
+[33,2026,"G. K. K. Toirova, K. K. Turaev, K. B. U. Kholturaev, ME* et al.","Crystal structure and characterisation of a multicomponent nickel(II) crystal containing 1,10-phenanthroline and 4-nitroaniline","Chem. Pap.","(2026)","10.1007/s11696-026-06191-5",1,0],
+[34,2023,"M. Rajasekar, K. Jayamoorthy, S. P. Meenakshisundaram, ME, K. I. Dhanalekshmi","Growth, characterization and theoretical studies of cadmium(II) thiourea complexes: a comparative study","Inorg. Nano-Met. Chem.","53 (2023) 995–1006","10.1080/24701556.2021.1956965",0,0],
+[35,2017,"S. Sivaraman, C. Balakrishnan, ME et al.","Crystal growth, structure and characterization of diglycine zinc dipicrate: centrosymmetric crystal exhibiting second harmonic generation efficiency","Mol. Cryst. Liq. Cryst.","656 (2017) 153–168","10.1080/15421406.2017.1401291",0,0],
+[36,2017,"A. Rajavel, ME et al.","Polymorphs of 4-isopropylbenzylidine thiophene-2-carbohydrazide: crystal growth and density functional theory computations","J. Mol. Struct.","1130 (2017) 138–149","10.1016/j.molstruc.2016.10.025",0,0],
+[37,2016,"R. Agilandeshwari, ME et al.","Hyperpolarizability, Hirshfeld and density functional theory computations of a nonlinear optical picrate","Mol. Cryst. Liq. Cryst.","625 (2016) 238–252","10.1080/15421406.2015.1069477",0,0],
+[38,2016,"ME et al.","Supramolecular architecture of third-order nonlinear optical ammonium picrate: crystal growth and DFT approach","Optik","127 (2016) 6134–6149","10.1016/j.ijleo.2016.04.060",0,1],
+[39,2016,"ME et al.","Conformational polymorphs of isobutyl-6-amino-5-cyano-2-methyl-4-phenyl-4H-pyran-3-carboxylate: spectroscopic, structural and DFT approach","Acta Crystallogr. B","72 (2016) 301–309","10.1107/S2052520616003310",0,1],
+[40,2015,"M. Rajasekar, V. Meenatchi, ME et al.","Growth and characterization of a mixed crystal ethylenethiourea cadmium nickel chloride","Optik","126 (2015) 3326–3328","10.1016/j.ijleo.2015.07.145",0,0],
+[41,2015,"ME et al.","Hydrogen-bonded supramolecular architecture in NLO-active ammonium 2,4-dinitrophenolate hydrate","J. Appl. Crystallogr.","48 (2015) 844–852","10.1107/S1600576715006445",0,1],
+[42,2015,"M. Rajasekar, K. Muthu, ME et al.","Synthesis, growth, structure and characterization of molybdenum zinc thiourea complex crystals","Acta Crystallogr. B","71 (2015) 285–292","10.1107/S2052520615005922",0,0],
+[43,2015,"J. Vijila Manonmoni, G. Ramasamy, ME et al.","Synthesis, growth, structure and characterization of potassium lithium hydrogen phthalate mixed crystals","RSC Adv.","5 (2015) 46282–46289","10.1039/C5RA05634A",0,0],
+[44,2015,"ME, S. P. Meenakshisundaram","Crystal growth, characterization and density functional theory computations of supramolecular N-carbamothioyl acetamide","Cryst. Res. Technol.","50 (2015) 395–404","10.1002/crat.201500031",0,1],
+[45,2015,"K. Muthu, V. Meenatchi, M. Rajasekar, ME et al.","Combined theoretical and experimental studies on the molecular structure, spectral and Hirshfeld surface studies of NLO tris(thiourea)zinc(II) sulphate crystals","J. Mol. Struct.","1091 (2015) 210–221","10.1016/j.molstruc.2015.02.085",0,0],
+[46,2015,"ME et al.","Optical, vibrational, NBO, first-order molecular hyperpolarizability and Hirshfeld surface analysis of a nonlinear optical chalcone","Spectrochim. Acta A","140 (2015) 311–327","10.1016/j.saa.2014.12.011",0,1],
+[47,2015,"ME et al.","Growth and characterization of 2-amino-5-nitrobenzophenone picrate crystal","J. Therm. Anal. Calorim.","119 (2015) 885–890","10.1007/s10973-014-4255-8",0,1],
+[48,2015,"M. Rajasekar, K. Muthu, ME et al.","Growth, hyperpolarizability, characterization and theoretical studies of NLO active tris(allylthiourea)mercury(II) chloride","J. Mol. Struct.","1085 (2015) 147–154","10.1016/j.molstruc.2014.12.084",0,0],
+[49,2015,"R. Agilandeshwari, K. Muthu, V. Meenatchi, K. Meena, M. Rajasekar, ME et al.","Crystal growth, characterization and theoretical studies of alkaline earth metal-doped tetrakis(thiourea)nickel(II) chloride","Spectrochim. Acta A","137 (2015) 383–388","10.1016/j.saa.2014.08.089",0,0],
+[50,2015,"ME et al.","Crystal growth, characterization and theoretical studies of 4-aminopyridinium picrate","Spectrochim. Acta A","135 (2015) 805–813","10.1016/j.saa.2014.07.069",0,1],
+[51,2015,"ME et al.","Synthesis, crystal growth, characterization and theoretical studies of 4-aminobenzophenonium picrate","Spectrochim. Acta A","135 (2015) 46–54","10.1016/j.saa.2014.06.154",0,1],
+[52,2014,"K. Meena, K. Muthu, V. Meenatchi, M. Rajasekar, ME et al.","Influence of Cs(I)-doping on the spectral, thermal, morphological and optical properties of bis(thiourea)zinc(II) chloride crystals","Spectrochim. Acta A","125 (2014) 308–312","10.1016/j.saa.2014.01.101",0,0]
+];
+const REV=[["Journal of Molecular Structure","Elsevier",84,"Q2"],["Computational and Theoretical Chemistry","Elsevier",5,"Q2"],["Chemical Physics Impact","Elsevier",2,"Q1"],["Journal of Solid State Chemistry","Elsevier",2,"Q2"],["Microchemical Journal","Elsevier",2,"Q2"],["Results in Chemistry","Elsevier",2,"Q2"],["Spectrochimica Acta Part A","Elsevier",2,"Q1"],["Chemical Physics","Elsevier",1,"Q2"],["Inorganica Chimica Acta","Elsevier",1,"Q2"],["J. Science: Advanced Materials and Devices","Elsevier",1,"Q1"],["Journal of the Indian Chemical Society","Elsevier",1,"Q2"],["Materials Today Physics","Elsevier",1,"Q1"],["Talanta","Elsevier",1,"Q1"],["BMC Chemistry","Springer Nature",1,"Q2"],["Discover Chemistry","Springer Nature",1,"Q3"],["Ionics","Springer Nature",1,"Q2"],["J. Inorg. Organomet. Polym. Mater.","Springer Nature",1,"Q2"],["Journal of Molecular Modeling","Springer Nature",1,"Q3"],["Mini-Reviews in Medicinal Chemistry","Bentham Science",1,"Q2"]];
+const POSTS=[
+["Sep 2026","Honour","Appointed Honorary Professor in Uzbekistan","The Academic Council of the Institute of General and Inorganic Chemistry, Academy of Sciences of the Republic of Uzbekistan, conferred the title of Honorary Professor, recognising joint work on new coordination compounds.","hex"],
+["Dec 2026","Publications","33 research papers published in 2026","A record year: 33 SCI-indexed papers on coordination complexes, organic salts and π-conjugated crystals, 28 of them as corresponding author.","bars"],
+["Feb 2026","Career","Associate Professor at CMR Technical Campus","Joined the Department of Chemistry, CMR Technical Campus, Hyderabad, as Associate Professor, after more than ten years of teaching and research.","step"],
+["2026","Peer review","Elsevier reviewer recognition: 84 reviews","Recognised by Elsevier for 84 completed reviews for the Journal of Molecular Structure, part of 111 reviews across 19 journals.","check"],
+["Mar 2026","Membership","Life Member of IAENG","Joined the International Association of Engineers as a Life Member (No. 555003).","ring"],
+["Nov 2026","Training","FDP: Molecular Design to Drug Discovery","Completed a one-week national FDP on experimental and computational approaches to drug discovery at Seethalakshmi Ramaswami College, Tiruchirappalli.","wave"],
+["Sep 2026","Training","AICTE ATAL FDP on AI-driven chemical systems","Completed the AICTE ATAL Academy FDP on computational modelling and AI-driven chemical systems for green hydrogen.","wave"],
+["2016","Milestone","Ph.D. awarded, Annamalai University","Doctoral work on the growth, structure and DFT study of nonlinear optical picrates and related crystals, with 16 papers published during the Ph.D.","hex"],
+["Oct 2014","Award","First Prize, Best Paper in X-ray Crystallography","Won the best paper prize at the UGC-sponsored National Seminar on Recent Trends in X-ray Crystallography, Tiruchirappalli.","star"]
+];
+
+/* ---------- helpers ---------- */
+const $=s=>document.querySelector(s);
+const QC={Q1:"#2dd4bf",Q2:"#38bdf8",Q3:"#fbbf24",Q4:"#fb7185"};
+const NS="http://www.w3.org/2000/svg";
+function el(svg,tag,attrs,text){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(text!=null)e.textContent=text;svg.appendChild(e);return e}
+const esc=s=>s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+
+/* ---------- publications ---------- */
+let filt="all";
+function renderPubs(){
+  const q=$("#q").value.trim().toLowerCase();let html="",last=null,n=0;
+  for(const p of P){
+    const [no,yr,au,ti,jo,de,doi,corr,first]=p,qq=JQ[jo];
+    if(filt==="Q1"&&qq!=="Q1")continue; if(filt==="Q2"&&qq!=="Q2")continue;
+    if(filt==="corr"&&!corr)continue; if(filt==="first"&&!first)continue;
+    if(q&&!(ti+au+jo+yr).toLowerCase().includes(q))continue;
+    n++;
+    const grp=yr>=2026?"2026":yr>=2017?"2017 – 2023":"2014 – 2016";
+    if(grp!==last){html+=`<div class="yr-h">${grp}</div>`;last=grp}
+    const auth=esc(au).replace(/ME\*/,"<b>A. Aditya Prasad*</b>").replace(/ME/,"<b>A. Aditya Prasad</b>");
+    const link=doi?` · <a href="https://doi.org/${doi}" target="_blank" rel="noopener">doi:${doi}</a>`:"";
+    html+=`<div class="pub"><div class="n">${String(no).padStart(2,"0")}</div><div><div class="t">${esc(ti)}</div><div class="a">${auth}</div><div class="j"><em>${jo}</em> ${de}${link}</div></div><div class="tags"><span class="q ${qq}">${qq}</span>${first?'<span class="role">First</span>':''}${corr?'<span class="role">Corresponding</span>':''}</div></div>`;
+  }
+  $("#pubList").innerHTML=html||'<p style="color:var(--muted);padding:20px 0">No papers match.</p>';
+  $("#cnt").textContent=n+" of 52";
+}
+$("#q").addEventListener("input",renderPubs);
+document.querySelectorAll(".chip").forEach(c=>c.onclick=()=>{document.querySelectorAll(".chip").forEach(x=>x.classList.remove("on"));c.classList.add("on");filt=c.dataset.f;renderPubs()});
+renderPubs();
+
+/* ---------- reviews table ---------- */
+$("#revBody").innerHTML=REV.map((r,i)=>`<tr><td class="mono" style="color:var(--muted)">${i+1}</td><td>${r[0]}</td><td style="color:var(--muted)">${r[1]}</td><td><span class="q ${r[3]}">${r[3]}</span></td><td class="num">${r[2]}</td></tr>`).join("")+`<tr><td></td><td><b>Total</b></td><td></td><td></td><td class="num"><b>111</b></td></tr>`;
+
+/* ---------- charts ---------- */
+function donut(id,data,center,sub,legendId){
+  const s=$(id),cx=130,cy=130,R=100,r=64;let a0=-Math.PI/2;const tot=data.reduce((t,d)=>t+d[1],0);
+  data.forEach(([lab,v,c])=>{const a1=a0+2*Math.PI*v/tot,lg=a1-a0>Math.PI?1:0;
+    const p=(a,rad)=>[cx+rad*Math.cos(a),cy+rad*Math.sin(a)];const [x0,y0]=p(a0,R),[x1,y1]=p(a1,R),[x2,y2]=p(a1,r),[x3,y3]=p(a0,r);
+    el(s,"path",{d:`M${x0} ${y0}A${R} ${R} 0 ${lg} 1 ${x1} ${y1}L${x2} ${y2}A${r} ${r} 0 ${lg} 0 ${x3} ${y3}Z`,fill:c,stroke:"#0c1a2e","stroke-width":2.5});a0=a1});
+  el(s,"text",{x:cx,y:cy+4,"text-anchor":"middle",fill:"#e6eef8","font-size":34,"font-weight":700},center);
+  el(s,"text",{x:cx,y:cy+26,"text-anchor":"middle",fill:"#93a7c1","font-size":12},sub);
+  let y=58;data.forEach(([lab,v,c])=>{el(s,"rect",{x:268,y:y-11,width:14,height:14,rx:3,fill:c});
+    el(s,"text",{x:290,y:y,fill:"#e6eef8","font-size":15,"font-weight":600},lab);
+    el(s,"text",{x:290,y:y+17,fill:"#93a7c1","font-size":12},`${v} · ${(100*v/tot).toFixed(1)}%`);y+=46});
+}
+donut("#cQuart",[["Q1",9,QC.Q1],["Q2",36,QC.Q2],["Q3",5,QC.Q3],["Q4",2,QC.Q4]],"52","papers");
+donut("#cRevPub",[["Elsevier",105,"#22d3ee"],["Springer Nature",5,"#a78bfa"],["Bentham",1,"#fbbf24"]],"111","reviews");
+
+(function years(){const s=$("#cYear"),Y=[[2014,1],[2015,12],[2016,3],[2017,2],[2023,1],[2026,33]];
+  const x0=40,w=340,h=190,base=220,max=35;const bw=w/Y.length;
+  for(let g=0;g<=35;g+=10){const y=base-h*g/max;el(s,"line",{x1:x0,x2:x0+w,y1:y,y2:y,stroke:"#1d3555"});el(s,"text",{x:x0-8,y:y+4,fill:"#93a7c1","font-size":11,"text-anchor":"end"},g)}
+  const defs=el(s,"defs",{}),lg=el(defs,"linearGradient",{id:"gy",x1:0,y1:0,x2:0,y2:1});el(lg,"stop",{offset:0,"stop-color":"#22d3ee"});el(lg,"stop",{offset:1,"stop-color":"#0e7490"});
+  Y.forEach(([yr,v],i)=>{const bh=h*v/max,x=x0+i*bw+bw*.2;el(s,"rect",{x,y:base-bh,width:bw*.6,height:bh,rx:5,fill:yr===2026?"#fbbf24":"url(#gy)"});
+    el(s,"text",{x:x+bw*.3,y:base-bh-7,"text-anchor":"middle",fill:"#e6eef8","font-size":13,"font-weight":600},v);
+    el(s,"text",{x:x+bw*.3,y:base+18,"text-anchor":"middle",fill:"#93a7c1","font-size":12},yr)});
+})();
+
+(function journals(){const s=$("#cJour"),cnt={};P.forEach(p=>cnt[p[4]]=(cnt[p[4]]||0)+1);
+  const J=Object.entries(cnt).sort((a,b)=>b[1]-a[1]);const x0=230,w=550,rowH=25,max=18;
+  J.forEach(([j,v],i)=>{const y=10+i*rowH,bw=Math.max(6,w*v/max);
+    el(s,"text",{x:x0-10,y:y+15,"text-anchor":"end",fill:"#c5d4e8","font-size":12.5},j);
+    el(s,"rect",{x:x0,y:y+3,width:w,height:16,rx:4,fill:"#0c1a2e"});
+    el(s,"rect",{x:x0,y:y+3,width:bw,height:16,rx:4,fill:QC[JQ[j]]});
+    el(s,"text",{x:x0+bw+8,y:y+16,fill:"#e6eef8","font-size":12,"font-weight":600},v)});
+})();
+
+(function auth(){const s=$("#cAuth"),A=[["Co-author",40,"#a78bfa"],["Corresponding author",28,"#22d3ee"],["First author",12,"#fbbf24"]];
+  A.forEach(([l,v,c],i)=>{const y=20+i*68,w=330*v/52;el(s,"text",{x:0,y:y,fill:"#c5d4e8","font-size":13},l);
+    el(s,"rect",{x:0,y:y+10,width:330,height:26,rx:13,fill:"#0c1a2e"});el(s,"rect",{x:0,y:y+10,width:w,height:26,rx:13,fill:c});
+    el(s,"text",{x:345,y:y+29,fill:"#e6eef8","font-size":16,"font-weight":700},v);
+    el(s,"text",{x:w-10,y:y+28,"text-anchor":"end",fill:"#03121f","font-size":11,"font-weight":600},Math.round(100*v/52)+"%")});
+})();
+
+(function revs(){const s=$("#cRev"),x0=170,w=200,rowH=21,lmax=Math.log10(100);
+  REV.forEach(([j,p,v,q],i)=>{const y=6+i*rowH,bw=Math.max(8,w*(Math.log10(v)+.3)/(lmax+.3));
+    const short=j.length>26?j.slice(0,25)+"…":j;
+    el(s,"text",{x:x0-8,y:y+13,"text-anchor":"end",fill:"#c5d4e8","font-size":11},short);
+    el(s,"rect",{x:x0,y:y+3,width:bw,height:13,rx:3,fill:QC[q]});
+    el(s,"text",{x:x0+bw+6,y:y+14,fill:"#e6eef8","font-size":11,"font-weight":600},v)});
+})();
+
+/* ---------- posts ---------- */
+const COV={
+ hex:`<polygon points="200,20 262,55 262,125 200,160 138,125 138,55" fill="none" stroke="#22d3ee" stroke-width="3"/><polygon points="200,50 236,70 236,110 200,130 164,110 164,70" fill="none" stroke="#fbbf24" stroke-width="2"/><circle cx="200" cy="90" r="8" fill="#2dd4bf"/>`,
+ bars:[10,22,14,40,28,62,90].map((h,i)=>`<rect x="${110+i*28}" y="${140-h}" width="18" height="${h}" rx="3" fill="${i==6?'#fbbf24':'#22d3ee'}" opacity="${.4+i*.09}"/>`).join(""),
+ step:`<path d="M110 140h50v-30h50v-30h50v-30h40" fill="none" stroke="#2dd4bf" stroke-width="4"/><circle cx="300" cy="50" r="9" fill="#fbbf24"/>`,
+ check:`<circle cx="200" cy="90" r="50" fill="none" stroke="#22d3ee" stroke-width="3"/><path d="M175 92l17 17 35-38" fill="none" stroke="#fbbf24" stroke-width="6" stroke-linecap="round"/>`,
+ ring:`<circle cx="180" cy="90" r="40" fill="none" stroke="#a78bfa" stroke-width="4"/><circle cx="225" cy="90" r="40" fill="none" stroke="#22d3ee" stroke-width="4"/>`,
+ wave:`<path d="M80 90c20-50 40-50 60 0s40 50 60 0 40-50 60 0 40 50 60 0" fill="none" stroke="#2dd4bf" stroke-width="3"/><path d="M80 90h240" stroke="#fbbf24" stroke-dasharray="4 6"/>`,
+ star:`<polygon points="200,35 215,75 258,77 224,103 236,145 200,121 164,145 176,103 142,77 185,75" fill="none" stroke="#fbbf24" stroke-width="3"/>`
+};
+const GR=["#0e3a4f,#07111f","#3b2a07,#07111f","#0d3b36,#07111f","#2a1d4a,#07111f"];
+$("#posts").innerHTML=POSTS.map((p,i)=>{const g=GR[i%4].split(",");return `<article class="card post reveal"><div class="cover" style="background:radial-gradient(circle at 50% 40%,${g[0]},${g[1]})"><svg viewBox="0 0 400 180" preserveAspectRatio="xMidYMid meet">${COV[p[4]]}</svg></div><div class="body"><span class="cat">${p[1]}</span><span class="date">${p[0]}</span><h3>${p[2]}</h3><p>${p[3]}</p></div></article>`}).join("");
+
+/* ---------- counters, reveal, menu ---------- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(r=>io.observe(r));
+document.querySelectorAll("[data-to]").forEach(b=>{const to=+b.dataset.to,t0=performance.now();(function f(t){const k=Math.min(1,(t-t0)/1400);b.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(t0)});
+$("#menuBtn").onclick=()=>$("#menu").classList.toggle("open");
+document.querySelectorAll("#menu a").forEach(a=>a.onclick=()=>$("#menu").classList.remove("open"));
+
+/* ---------- molecular network background ---------- */
+(function(){const c=$("#mol"),x=c.getContext("2d");let W,H,N=[];
+  function size(){W=c.width=c.offsetWidth*devicePixelRatio;H=c.height=c.offsetHeight*devicePixelRatio;N=Array.from({length:Math.round(W*H/26000)},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25,r:(Math.random()*2+1.5)*devicePixelRatio,c:["#22d3ee","#2dd4bf","#fbbf24","#93a7c1"][Math.random()*4|0]}))}
+  size();addEventListener("resize",size);
+  const D=140*devicePixelRatio,reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  (function draw(){x.clearRect(0,0,W,H);
+    for(let i=0;i<N.length;i++){const a=N[i];if(!reduce){a.x+=a.vx;a.y+=a.vy;if(a.x<0||a.x>W)a.vx*=-1;if(a.y<0||a.y>H)a.vy*=-1}
+      for(let j=i+1;j<N.length;j++){const b=N[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<D){x.strokeStyle=`rgba(34,211,238,${.22*(1-d/D)})`;x.lineWidth=devicePixelRatio;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()}}}
+    for(const a of N){x.fillStyle=a.c;x.beginPath();x.arc(a.x,a.y,a.r,0,7);x.fill()}
+    if(!reduce)requestAnimationFrame(draw)})();
+})();
+</script>
 </body>
 </html>
